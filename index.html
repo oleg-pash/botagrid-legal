@@ -156,7 +156,7 @@
 
       <article id="content-uk" class="card">
         <h1>Політика конфіденційності</h1>
-        <p class="updated">Останнє оновлення: 17 грудня 2026 р.</p>
+        <p class="updated">Останнє оновлення: 24 грудня 2026 р.</p>
 
         <p>
           <strong>Botagrid</strong> — це офлайн-застосунок для обліку та картографування рослин на вашій ділянці.
@@ -165,9 +165,10 @@
 
         <h2>1. Зберігання ваших даних</h2>
         <p>
-          Усі дані про ділянки, зони, рослини, нотатки та фотографії зберігаються
-          <strong>виключно локально на вашому пристрої</strong> (у локальній базі SQLite та сховищі застосунку).
-          Ми не збираємо, не продаємо і не передаємо вміст вашого саду на сторонні сервери.
+          Усі дані про ділянки, зони, рослини, нотатки, фотографії та файли резервних копій (<code>.csv</code>, <code>.zip</code>)
+          зберігаються <strong>виключно локально на вашому пристрої</strong> (у локальній базі SQLite та сховищі застосунку)
+          і <strong>не передаються на сервери розробника</strong>.
+          Ми не збираємо, не продаємо і не передаємо вміст вашого саду третім особам.
         </p>
 
         <h2>2. Дозволи пристрою</h2>
@@ -176,10 +177,11 @@
           <li><strong>Файли та експорт:</strong> використовуються лише за вашою дією для експорту або відновлення резервних копій (.csv / .zip).</li>
         </ul>
 
-        <h2>3. Безкоштовний застосунок</h2>
+        <h2>3. Безкоштовний застосунок, без реклами та акаунта</h2>
         <p>
-          <strong>Botagrid v1.0</strong> є повністю безкоштовним застосунком і не містить
-          покупок у застосунку, підписок, реклами чи сторонніх рекламних трекерів.
+          <strong>Botagrid</strong> є безкоштовним застосунком: він <strong>не містить реклами</strong>,
+          <strong>не використовує рекламний ідентифікатор (Advertising ID)</strong>, не містить рекламних трекерів,
+          підписок чи покупок у застосунку та <strong>не потребує створення облікового запису</strong>.
           Ми не збираємо й не обробляємо жодних платіжних даних.
         </p>
         <p>
@@ -187,11 +189,20 @@
           які ви самі введете у формі.
         </p>
 
-        <h2>4. Діагностика збоїв</h2>
+        <h2>4. Діагностика збоїв (Sentry)</h2>
         <p>
-          Для швидкого виправлення критичних помилок застосунок може надсилати анонімні технічні звіти про збої
-          (версія застосунку, версія ОС, технічний стек помилки) через сервіс моніторингу збоїв (Sentry)
-          без персональних даних і без вмісту вашого саду.
+          Для виявлення та виправлення критичних помилок застосунок використовує сервіс краш-репортингу
+          <strong>Sentry</strong>. У разі збою або для базового моніторингу стабільності Sentry може отримувати
+          виключно анонімні технічні дані:
+        </p>
+        <ul>
+          <li>логи збоїв (crash logs) і стек-трейси помилок;</li>
+          <li>технічну діагностику пристрою (модель пристрою, версія ОС, версія застосунку, обсяг памʼяті, системні події / breadcrumbs, статус сесій);</li>
+          <li>анонімний локальний ідентифікатор інсталяції (installation UUID), не привʼязаний до вашої особи.</li>
+        </ul>
+        <p>
+          У звіти Sentry <strong>не передаються</strong> персональні дані (PII), IP-адреси не зберігаються,
+          а вміст вашого саду, назви рослин, нотатки й фотографії ніколи не включаються.
         </p>
 
         <h2>5. Видалення даних</h2>
@@ -208,7 +219,7 @@
 
       <article id="content-en" class="card hidden">
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: December 17, 2026</p>
+        <p class="updated">Last updated: December 24, 2026</p>
 
         <p>
           <strong>Botagrid</strong> is an offline-first mobile app for mapping and cataloging plants on your plot.
@@ -217,9 +228,10 @@
 
         <h2>1. Local Data Storage</h2>
         <p>
-          All garden maps, zones, plant records, notes, and photos are stored
-          <strong>exclusively on your device</strong> (in local SQLite storage and app document storage).
-          We do not collect, sell, or upload your garden data to external servers.
+          All garden maps, zones, plant records, notes, photos, and backup files (<code>.csv</code>, <code>.zip</code>) are stored
+          <strong>exclusively locally on your device</strong> (in local SQLite storage and app document storage)
+          and are <strong>never transmitted to developer servers</strong>.
+          We do not collect, sell, or share your garden contents with third parties.
         </p>
 
         <h2>2. Device Permissions</h2>
@@ -228,19 +240,29 @@
           <li><strong>Files &amp; Sharing:</strong> accessed only when you explicitly export or import backups (.csv / .zip).</li>
         </ul>
 
-        <h2>3. Free App</h2>
+        <h2>3. Free App, No Ads &amp; No Account</h2>
         <p>
-          <strong>Botagrid v1.0</strong> is completely free and contains no
-          in-app purchases, subscriptions, ads, or advertising trackers. We do not collect or process any payment information.
+          <strong>Botagrid</strong> is completely free: it contains <strong>no ads</strong>,
+          <strong>does not use the Advertising ID</strong>, includes no advertising trackers, subscriptions, or in-app purchases,
+          and <strong>does not require creating an account</strong>. We do not collect or process any payment information.
         </p>
         <p>
           If you voluntarily open an external feedback form, only the answers you explicitly submit in that form are collected.
         </p>
 
-        <h2>4. Crash Diagnostics</h2>
+        <h2>4. Crash Reporting &amp; Diagnostics (Sentry)</h2>
         <p>
-          To detect and fix crashes quickly, the app may transmit anonymous technical crash diagnostics
-          (app version, OS version, stack trace) via crash reporting (Sentry) without personal information or garden contents.
+          To detect and fix crashes reliably, the app uses <strong>Sentry</strong> for crash reporting.
+          When an unexpected error occurs or for basic stability monitoring, Sentry may receive strictly anonymous technical diagnostics:
+        </p>
+        <ul>
+          <li>crash logs and error stack traces;</li>
+          <li>technical diagnostics (device model, OS version, app version, memory usage, system events / breadcrumbs, session status);</li>
+          <li>an anonymous local installation identifier (installation UUID) that is not linked to your identity.</li>
+        </ul>
+        <p>
+          No personally identifiable information (PII) is sent, IP addresses are not stored, and your garden data,
+          plant names, notes, and photos are never included in Sentry reports.
         </p>
 
         <h2>5. Data Deletion</h2>
